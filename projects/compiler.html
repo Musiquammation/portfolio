@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Compiler - Musiquammation</title>
+    <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+    <header>
+        <h1>Compiler</h1>
+        <nav>
+            <a href="../index.html">Home</a>
+            <a href="../index.html#projects">Projects</a>
+        </nav>
+    </header>
+
+    <main>
+        <section>
+            <h2>About this compiler</h2>
+            <p>
+                This project is a C-based compiler that extends the language with <strong>meta-programming capabilities for types</strong>. 
+                It allows developers to define rich type information and automatic safety checks at compile-time.
+            </p>
+
+            <p>
+                For example, the <code>Pointer</code> class includes a <code>state</code> member with the possible values:
+            </p>
+            <ul>
+                <li><code>COMPLETE</code></li>
+                <li><code>READONLY</code></li>
+                <li><code>WRITE_FIRST</code></li>
+                <li><code>UNSAFE</code></li>
+            </ul>
+
+            <p>
+                Here, <code>WRITE_FIRST</code> indicates that the pointer must be modified before access. 
+                The compiler verifies these rules to <strong>prevent runtime errors</strong> and ensure code safety.
+            </p>
+
+            <p>
+                Additionally, the compiler can track logical preconditions. For instance:
+            </p>
+
+            <pre><code>isMajor();
+viewMajorContent();</code></pre>
+
+            <p>
+                The type system ensures that <code>isMajor()</code> is called before <code>viewMajorContent()</code> by setting a property 
+                <code>majorChecked = true/false</code>. If the precondition is not satisfied, the compiler triggers a 
+                <strong>compile-time error</strong>, preventing potential bugs.
+            </p>
+
+            <p>
+                This approach enables <strong>automatic verification of program correctness</strong> at compile time, improving reliability and safety.
+            </p>
+
+            <h3>Technologies Used</h3>
+            <p>
+                <span class="langC">C</span>
+            </p>
+
+            <h3>Git Repository</h3>
+            <p>
+                <a href="https://github.com/Musiquammation/compiler" target="_blank" class="project">View on GitHub</a>
+            </p>
+        </section>
+    </main>
+
+    <footer>
+        <p>© 2025 Musiquammation</p>
+    </footer>
+</body>
+</html>
