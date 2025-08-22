@@ -49,6 +49,10 @@ nav a:hover {
     color: #000;
 }
 
+
+cite {
+    margin-left: 20px;
+}
 /* Sections */
 section {
     margin: 2.5rem 0;
@@ -144,15 +148,10 @@ footer {
 .bigProject {
     font-weight: bold;
     color: rgb(143, 0, 0);
-    text-decoration: underline;
 }
 
 /* Responsive */
 @media (max-width: 600px) {
-    body {
-        padding: 0.5rem;
-    }
-
     header h1 {
         font-size: 1.8rem;
     }
