@@ -19,6 +19,8 @@ body {
     padding: 1rem;
 }
 
+
+
 /* Header */
 header {
     text-align: center;
@@ -111,6 +113,10 @@ footer {
     transform: translateY(-.1rem);
 }
 
+*[class^="techno"] {
+    font-style: italic;
+}
+
 /* Langages */
 .langC { background-color: #1E90FF; }
 .langJS { background-color: #FFD700; color: #000; }
@@ -121,10 +127,8 @@ footer {
 
 /* Technos */
 .technoNodeJS { background-color: #83CD29; color: #000; }
-.technoMySQL { background-color: #00758F; }
-.technoGit { background-color: #F1502F; }
-.technoGCC { background-color: #FF5733; }
 .technoReactNative { background-color: #61DBFB; color: #000; }
+.technoMultiplayer { background-color: #F1502F;}
 
 /* Links projets */
 .project {

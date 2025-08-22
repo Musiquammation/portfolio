@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<title>Villager Studio - Musiquammation</title>
+	<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+	<header>
+		<h1>Villager Studio</h1>
+		<nav>
+			<a href="../index.html">Home</a>
+			<a href="../index.html#projects">Projects</a>
+		</nav>
+	</header>
+
+	<main>
+		<section>
+			<h2>About the Project</h2>
+			<p style="text-align: justify;">
+				<strong>Villager Studio</strong> is my biggest project so far: an online multiplayer platform with 
+				competitive 2v2 games.  
+				It combines a <span class="technoNodeJS">Node.js</span> server for handling the interface, user data, and account management, 
+				with a custom <span class="langC">C</span> server responsible for running the game sessions.  
+				When a player connects, they communicate with the Node.js server, and during the match, packets are 
+				directly exchanged with the C server for maximum performance.
+			</p>
+
+			<h3>Game Modes</h3>
+			<ul>
+				<li><strong>AirBasket</strong> – A ball floats in the air, and baskets are placed on the map. Pass the ball to teammates to score.</li>
+				<li><strong>Sheriff's Chest</strong> – Damage the central chest. If you control the sheriff’s star, your damage is multiplied by 3.</li>
+				<li><strong>Smash Ball</strong> – Inspired by Smash Bros. Knock enemies out with a ball. Passing to teammates increases its speed and knockback.</li>
+				<li><strong>Block Move</strong> – Stars spawn on the map. Your character (a ball) collects them. Move blocks around to help yourself or block opponents.</li>
+				<li><strong>Gladior Kart</strong> – A 2D platformer racing mode inspired by Mario Kart.</li>
+			</ul>
+
+			<h3>Screenshots</h3>
+			<div class="screenshots">
+				<img src="img/villagerStudio-main.png" alt="Main Menu">
+				<img src="img/villagerStudio-leaderboard.png" alt="Leaderboard">
+				<img src="img/villagerStudio-leftPannel.png" alt="Left Panel">
+				<img src="img/villagerStudio-room.png" alt="Game Room">
+				<img src="img/villagerStudio-gladiorKart.png" alt="Gladior Kart Gameplay">
+				<img src="img/villagerStudio-smashBall.png" alt="Smash Ball Gameplay">
+			</div>
+
+			<h3>Trailer</h3>
+			<div style="margin:20px 0;">
+				<iframe width="560" height="315" 
+						src="https://www.youtube.com/embed/O58WSIQkk10" 
+						title="Villager Studio Trailer" 
+						frameborder="0" 
+						allowfullscreen>
+				</iframe>
+			</div>
+
+			<h3>Play Online</h3>
+			<p>
+				<a href="https://villager-studio.online/" target="_blank" class="project">
+					Visit Villager Studio
+				</a>
+			</p>
+		</section>
+	</main>
+
+	<footer>
+		<p>© 2025 Musiquammation</p>
+	</footer>
+
+
+	<style>
+		.screenshots {
+			display: flex;
+			flex-wrap: wrap;
+			justify-content: center;
+			gap: 15px;
+			margin-top: 15px;
+		}
+		.screenshots img {
+			flex: 1 1 45%;
+			max-width: 45%;
+			border-radius: 12px;
+			box-shadow: 0 4px 10px rgba(0,0,0,0.15);
+			transition: transform 0.3s ease, box-shadow 0.3s ease;
+		}
+		.screenshots img:hover {
+			transform: scale(1.05);
+			box-shadow: 0 6px 14px rgba(0,0,0,0.25);
+		}
+		iframe {
+			max-width: 100%;
+			border-radius: 12px;
+			box-shadow: 0 4px 10px rgba(0,0,0,0.15);
+		}
+	</style>
+</body>
+</html>
